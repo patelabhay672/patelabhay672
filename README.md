@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **patelabhay0302@gmail.com**
 
-- 📄 Know about my experiences [abhay672.in](abhay672.in)
+- 📄 Know about my experiences []()
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
